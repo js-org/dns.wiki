@@ -4,7 +4,7 @@ to make a pull request you have to determin a valid subdomain for your GitHub Pa
 if your GitHub URL looks like "foo.github.io" you should request the subdomain "foo"
 
 ### Project Page
-for a GitHub URL like "foo.github.io/bar" you can request either the subdomain "foo" or "bar"
+for a GitHub URL like "foo.github.io/bar", the subdomain "foo" or "bar" are possible
 
 The requested subdomain should match your username or the name of your project as close as possible, execeptions are possible for the sake of clarity, e.g.:
 * "foojs" > "foo"
