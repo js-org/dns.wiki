@@ -6,6 +6,7 @@ if your GitHub URL looks like "foo.github.io" you should request the subdomain "
 ### Project Page
 for a GitHub URL like "foo.github.io/bar", the subdomain "foo" or "bar" are possible
 
+### Exceptions
 The requested subdomain should match your username or the name of your project as close as possible, execeptions are possible for the sake of clarity, e.g.:
 * "foojs" > "foo"
 * "foo42" > "foo"
