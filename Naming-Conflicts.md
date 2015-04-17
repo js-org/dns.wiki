@@ -1,8 +1,8 @@
-_the following is a proposal to keep the domains community focused in case of competing interrests; we are open for disscusions_
+_the following is a proposal to keep the domains community focused in case of competing interests; we are open for discussions_
 ***
 
 
-A naming conflict happens when two or more users request the same subdomain (because GitHub usernames are unique, this only happens with identical named reposityories or if a repository name coincides a username)
+A naming conflict happens when two or more users request the same subdomain (because GitHub usernames are unique, this only happens with identical named repositories or if a repository name coincides a username)
 
 In case of a naming conflict, the parties should try to come to a **conciliation first**. If the conflict persists the subdomain will be given to the owner of the repository with the most valuable page. GitHub stars (or follower in case of a User-/Organisation Page) will be used as measurement.
 
