@@ -1,4 +1,4 @@
-After adding the CNAME file with ```foo.js.org``` you will probably receive a email from GitHub like:
+After adding the CNAME file with ```foo.js.org``` to your repo you will probably receive a email from GitHub:
 
 
 >The page build completed successfully, but returned the following warning:
