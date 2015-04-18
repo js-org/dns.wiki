@@ -1,4 +1,4 @@
-to make a pull request you have to determin a valid subdomain for your GitHub Page in advance.
+to make a pull request you have to determine a valid subdomain for your GitHub Page in advance.
 
 ### User-/Organisation Page
 if your GitHub URL looks like "foo.github.io" you should request the subdomain "foo"
