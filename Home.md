@@ -3,3 +3,5 @@
 ### [Subdomain Determination](https://github.com/js-org/dns/wiki/Subdomain-Determination)
 
 ### [Naming Conflicts](https://github.com/js-org/dns/wiki/Naming-Conflicts)
+
+### [GitHub Page build warning email](https://github.com/js-org/dns/wiki/GitHub-Page-build-warning-email)
