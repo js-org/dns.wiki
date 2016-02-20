@@ -5,5 +5,7 @@ This rule only exist to avoid name grabbing where people reserve one or more sub
 
 Two examples to explain this further:
 
-- http://autocratjs.github.io/autocrat/ is considered "no content" and gets rejected (see #125)
-- http://ncub8.js.org/ is ("not-very-shiny but valid") content that gets accepted (see #132)
+- http://autocratjs.github.io/autocrat is considered "no content" and gets rejected (see #125)
+- http://ncub8.js.org is ("not-very-shiny but valid") content that gets accepted (see #132)
+
+more examples with [label "no content"](https://github.com/js-org/dns.js.org/pulls?q=is%3Apr+is%3Aclosed+label%3A%22no+content%22)
