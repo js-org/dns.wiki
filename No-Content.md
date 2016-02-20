@@ -5,5 +5,5 @@ This rule only exist to avoid name grabbing where people reserve one or more sub
 
 Two examples to explain this further:
 
-http://autocratjs.github.io/autocrat/ is "no content" and gets rejected (see #125)
-http://ncub8.js.org/ is ("poor but valid") content that gets accepted (see #132)
+- http://autocratjs.github.io/autocrat/ is "no content" and gets rejected (see #125)
+- http://ncub8.js.org/ is ("poor but valid") content that gets accepted (see #132)
