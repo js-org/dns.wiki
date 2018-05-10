@@ -10,4 +10,4 @@ To give some reliability and an adequate perspective to the holders of subdomain
 
 **To be on the safe side with your subdomain you should not request one for a personal fork of a prominent project such as "jquery" or "angular".**
 
-(A naming conflict - or something similar - only happend once in over 3 years. Thank you for being so responsible :+1:)
+*A naming conflict - or something similar - only happend once in over 3 years. Thank you for being so responsible :+1:*
