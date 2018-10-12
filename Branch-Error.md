@@ -2,7 +2,7 @@ It happens quite often that pull requests "try" to map files from the `gh-pages`
 
 If you have problems to submit a valid pull request with the tools you have chosen, you should try to do it directly in the webfrontend:
 
-- navigate to the file you want to change: https://github.com/js-org/dns.js.org/edit/master/cnames_active.js
+- navigate to the file you want to change: https://github.com/js-org/js.org/edit/master/cnames_active.js
 - switch to editing mode with the pencil button
 - add your line in the editor
 - press the green button to save and file the pull request
