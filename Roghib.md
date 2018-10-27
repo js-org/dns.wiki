@@ -1,8 +1,7 @@
 
-<header">
 <h1>Roghib</h1>
 <h5><i>I'm just hanging out, being myself, and doing my work.</i></h5>
-</header>
+
 
 <div>                                                   
 <h3 class="red">Build Everything!</h3>
