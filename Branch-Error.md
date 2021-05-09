@@ -5,6 +5,6 @@ If you have problems to submit a valid pull request with the tools you have chos
 - navigate to the file you want to change: https://github.com/js-org/js.org/edit/master/cnames_active.js
 - switch to editing mode with the pencil button
 - add your line in the editor
-- press the green button to save and file the pull request
+- press the green button to save and open the pull request
 
 If this doesn't work for you either I'm willing to help you by adding the the record manually (but that's far from ideal)
