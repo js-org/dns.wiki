@@ -6,6 +6,6 @@ This rule only exists to avoid name grabbing where people reserve one or more su
 Two examples to explain this further:
 
 - https://github.com/caracal7/fun.js is considered "no content" and gets rejected (see #125)
-- http://ncub8.js.org is ("not-very-shiny but valid") content that gets accepted (see #132)
+- https://finder.js.org is ("not-very-shiny but valid") content that gets accepted (see #132)
 
 more examples with [label "no content"](https://github.com/js-org/dns.js.org/pulls?q=is%3Apr+is%3Aclosed+label%3A%22no+content%22)
