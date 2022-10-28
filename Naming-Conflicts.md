@@ -8,6 +8,6 @@ In case of a naming conflict, the parties should try to come to a **conciliation
 
 To give some reliability and an adequate perspective to the holders of subdomains, a reassignment will take place not before 3 months after the naming conflict appeared the first time and will not recur within 3 months after that.
 
-**To be on the safe side with your subdomain you should not request one for a personal fork of a prominent project such as "jquery" or "angular".**
+**To be on the safe side with your subdomain you should not request one for a personal fork of a prominent project such as "react" or "vue".**
 
 *A naming conflict - or something similar - only happened once in over 3 years. Thank you for being so responsible :+1:*
