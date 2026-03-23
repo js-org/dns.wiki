@@ -2,7 +2,6 @@ JS.ORG does allow the use of its subdomains on other hosts besides Github Pages.
 
 - `alwaysdata.net`
 - `azurestaticapps.net`
-- `glitch.com`
 - `gitbook.com`
 - `gitlab.com`
 - `heroku.com`
