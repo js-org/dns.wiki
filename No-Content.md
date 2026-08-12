@@ -9,3 +9,10 @@ Two examples to explain this further:
 - https://finder.js.org is ("not-very-shiny and probably already outdated but valid") content that gets accepted (see #15)
 
 more examples with [label "no content"](https://github.com/js-org/dns.js.org/pulls?q=is%3Apr+is%3Aclosed+label%3A%22no+content%22)
+
+Also of note is that you cannot have a JS.ORG subdomain that simply redirects the user to somewhere outside of JS.ORG (automatic redirects to other JS.ORG subdomains are permitted). If you do need to send the user somewhere else, this must be via a manual user interaction (a button or a link), not anything automatic.
+
+Two examples to explain this further:
+
+- https://node.js.org
+- https://next.js.org
